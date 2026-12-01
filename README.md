@@ -8,9 +8,9 @@ Sou analista de infraestrutura em transição para análise de dados. Trabalho c
 
 **Sistema de agendamentos.** Projeto acadêmico em equipe, desenvolvido com Flask e MySQL. O cliente escolhe profissional, serviço e horário. Na área de gestão, uma consulta SQL conta os agendamentos por data. [Abrir o projeto de agendamentos](https://github.com/VitorMouraV/PI_faculdade/tree/master/projetoSenac)
 
-## Estudo de portfólio em preparação
+## Estudo em andamento
 
-**Análise de chamados de TI e cumprimento de SLA.** O estudo usa 480 chamados simulados para investigar qual fila merece atenção primeiro. Acessos teve o maior volume de entradas. Redes concentrou 47 dos 95 atrasos. A análise reúne planilha em Excel, consultas SQL e conferência dos indicadores com Python.
+**Análise de prazos no Service Desk.** A fila que recebe mais chamados também é a que acumula mais atrasos? Estou trabalhando nessa pergunta com uma planilha em Excel, consultas SQL e uma conferência dos resultados em Python.
 
 ## Formação
 
